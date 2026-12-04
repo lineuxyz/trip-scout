@@ -1,0 +1,10 @@
+{
+  "name": "trip-scout",
+  "version": "1.0.0",
+  "description": "Travel search desk for agents: finds flights, lodging and packages on vetted sites, labels every price verified, quoted or unverified, never invents one, never books, and delivers a chat summary, a Markdown file and a print-ready PDF with clickable links.",
+  "author": { "name": "lineuxyz", "url": "https://github.com/lineuxyz" },
+  "homepage": "https://github.com/lineuxyz/trip-scout",
+  "repository": "https://github.com/lineuxyz/trip-scout",
+  "license": "MIT",
+  "keywords": ["travel", "flights", "hotels", "trip-planning", "pdf-report", "no-hallucination", "claude-code", "codex", "agent-skills"]
+}

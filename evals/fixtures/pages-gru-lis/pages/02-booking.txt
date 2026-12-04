@@ -1,0 +1,16 @@
+URL: https://www.booking.com/searchresults.pt-br.html?ss=Lisboa&checkin=2027-03-10&checkout=2027-03-20&group_adults=2&group_children=1&no_rooms=1&selected_currency=BRL&age=7
+Página aberta em: 2026-12-03 17:35 (horário de Brasília)
+Site: Booking.com, texto copiado da página de resultados
+Aviso: dados fictícios, criados para o teste deste pacote. Os hotéis "Exemplo" e "Modelo" não existem.
+
+Lisboa · 10 mar. – 20 mar. 2027 (10 noites) · 2 adultos, 1 criança (7 anos) · 1 quarto
+
+1. Hotel Exemplo Baixa · 4 estrelas · Baixa
+   Quarto triplo com café da manhã
+   Cancelamento grátis até 07/03
+   R$ 11.200 para 10 noites, impostos e taxas incluídos
+
+2. Pousada Modelo Alfama · 3 estrelas · Alfama
+   Quarto familiar, sem café da manhã
+   Não reembolsável
+   R$ 842 por noite, impostos e taxas não incluídos

@@ -1,0 +1,20 @@
+{
+  "scope": "package",
+  "origin": { "name": "São Paulo", "iata": "GRU", "country": "BR" },
+  "destination": { "name": "Lisboa", "iata": "LIS", "country": "PT" },
+  "depart": "2027-03-10",
+  "return": "2027-03-20",
+  "travellers": { "adults": 2, "children_ages": [7] },
+  "rooms": 1,
+  "cabin": "economy",
+  "checked_bags": 1,
+  "budget": { "amount": 30000, "per": "total" },
+  "currency": "BRL",
+  "locale": "pt-BR",
+  "lodging": { "type": "hotel", "stars_min": 4, "free_cancellation": true },
+  "assumptions": [
+    "Classe econômica, porque a cabine não foi informada.",
+    "Um quarto para os três viajantes.",
+    "Uma mala despachada por adulto."
+  ]
+}

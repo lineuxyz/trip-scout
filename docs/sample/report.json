@@ -1,0 +1,541 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-03T17:40:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sample": true,
+  "tier": "A",
+  "tier_note": "Nesta amostra os valores foram inventados para mostrar o formato; em uma busca real cada preço vem da página aberta.",
+  "trip": {
+    "scope": "package",
+    "origin": {
+      "name": "São Paulo",
+      "iata": "GRU",
+      "country": "BR"
+    },
+    "destination": {
+      "name": "Lisboa",
+      "iata": "LIS",
+      "country": "PT"
+    },
+    "depart": "2027-03-10",
+    "return": "2027-03-20",
+    "travellers": {
+      "adults": 2,
+      "children_ages": [
+        7
+      ]
+    },
+    "rooms": 1,
+    "cabin": "economy",
+    "checked_bags": 1,
+    "budget": {
+      "amount": 30000,
+      "per": "total"
+    },
+    "currency": "BRL",
+    "locale": "pt-BR",
+    "lodging": {
+      "type": "hotel",
+      "stars_min": 4,
+      "free_cancellation": true
+    },
+    "assumptions": [
+      "Classe econômica, porque a cabine não foi informada.",
+      "Um quarto para os três viajantes.",
+      "Uma mala despachada por adulto."
+    ]
+  },
+  "picks": [
+    {
+      "label": "cheapest",
+      "offer_id": "f2",
+      "why": "Menor total para os três viajantes, com uma conexão de 2h40 em Madri."
+    },
+    {
+      "label": "fastest",
+      "offer_id": "f1",
+      "why": "Voo direto de 9h55 na ida e 10h20 na volta."
+    },
+    {
+      "label": "best_value",
+      "offer_id": "p1",
+      "why": "Voo direto mais hotel 4 estrelas com cancelamento grátis, R$ 1.140 abaixo da compra separada equivalente."
+    }
+  ],
+  "flights": [
+    {
+      "id": "f1",
+      "provider": "Companhia Aérea Exemplo",
+      "title": "GRU → LIS direto, ida e volta",
+      "details": [
+        "Ida qua. 10/03: 23:15 → 12:10 (+1), 9h55, sem escalas",
+        "Volta sáb. 20/03: 13:40 → 20:00, 10h20, sem escalas",
+        "1 mala de 23 kg por adulto incluída"
+      ],
+      "price": {
+        "amount": 14980,
+        "currency": "BRL",
+        "basis": "total",
+        "taxes_included": true
+      },
+      "status": "verified",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&hl=pt-BR&gl=BR&curr=BRL",
+      "seen_at": "2026-12-03T17:32:00-03:00",
+      "notes": "Tarifa com remarcação paga; reembolso não incluído."
+    },
+    {
+      "id": "f2",
+      "provider": "Linhas Aéreas Modelo",
+      "title": "GRU → LIS com 1 conexão em Madri",
+      "details": [
+        "Ida qua. 10/03: 15:05 → 06:50 (+1), 12h45, conexão de 2h40 em MAD",
+        "Volta sáb. 20/03: 09:10 → 19:35, 13h25, conexão de 3h05 em MAD",
+        "Só bagagem de mão: mala despachada cobrada à parte"
+      ],
+      "price": {
+        "amount": 13260,
+        "currency": "BRL",
+        "basis": "total",
+        "taxes_included": true
+      },
+      "status": "verified",
+      "url": "https://www.skyscanner.com.br/transporte/passagens-aereas/gru/lis/270310/270320/?adultsv2=2&childrenv2=7&cabinclass=economy&rtn=1",
+      "seen_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "id": "f3",
+      "provider": "Blog de promoções Exemplo",
+      "title": "GRU → LIS em março a partir de R$ 3.890 por pessoa",
+      "details": [
+        "Publicação de 01/12 com datas flexíveis em março",
+        "Sem horários nem regras de bagagem na publicação"
+      ],
+      "price": {
+        "amount": 3890,
+        "currency": "BRL",
+        "basis": "per_person",
+        "taxes_included": null
+      },
+      "status": "quoted",
+      "quoted_by": "Blog de promoções Exemplo",
+      "url": "https://www.kayak.com.br/flights/GRU-LIS/2027-03-10/2027-03-20/2adults/children-7?sort=bestflight_a",
+      "seen_at": "2026-12-03T17:20:00-03:00",
+      "notes": "Preço informado por terceiro. Não foi encontrado nas datas pedidas."
+    },
+    {
+      "id": "f4",
+      "provider": "Decolar",
+      "title": "GRU → LIS, ida e volta",
+      "details": [
+        "A página pediu confirmação de usuário antes dos resultados"
+      ],
+      "price": null,
+      "status": "unverified",
+      "url": "https://www.decolar.com/shop/flights/results/roundtrip/GRU/LIS/2027-03-10/2027-03-20/2/1/0"
+    }
+  ],
+  "lodging": [
+    {
+      "id": "h1",
+      "provider": "Hotel Exemplo Baixa (site próprio)",
+      "title": "Hotel Exemplo Baixa, 4 estrelas",
+      "details": [
+        "Quarto triplo, 10 noites",
+        "Café da manhã incluído",
+        "Cancelamento grátis até 07/03"
+      ],
+      "price": {
+        "amount": 11200,
+        "currency": "BRL",
+        "basis": "total",
+        "taxes_included": true
+      },
+      "status": "verified",
+      "url": "https://www.booking.com/searchresults.pt-br.html?ss=Lisboa&checkin=2027-03-10&checkout=2027-03-20&group_adults=2&group_children=1&no_rooms=1&selected_currency=BRL&age=7",
+      "seen_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "id": "h2",
+      "provider": "Pousada Modelo Alfama",
+      "title": "Pousada Modelo Alfama, 3 estrelas",
+      "details": [
+        "Quarto familiar, 10 noites",
+        "Sem café da manhã",
+        "Não reembolsável"
+      ],
+      "price": {
+        "amount": 842,
+        "currency": "BRL",
+        "basis": "per_night",
+        "taxes_included": false
+      },
+      "status": "verified",
+      "url": "https://www.hoteis.com/Hotel-Search?destination=Lisboa&startDate=2027-03-10&endDate=2027-03-20&rooms=1&adults=2&children=1_7",
+      "seen_at": "2026-12-03T17:32:00-03:00",
+      "notes": "Taxa turística municipal cobrada no hotel, fora deste valor."
+    },
+    {
+      "id": "h3",
+      "provider": "Airbnb",
+      "title": "Apartamentos inteiros em Lisboa",
+      "details": [
+        "A lista abriu, mas os totais não incluíam a taxa de limpeza"
+      ],
+      "price": null,
+      "status": "unverified",
+      "url": "https://www.airbnb.com.br/s/Lisboa/homes?checkin=2027-03-10&checkout=2027-03-20&adults=2&children=1"
+    }
+  ],
+  "packages": [
+    {
+      "id": "p1",
+      "provider": "Operadora Exemplo",
+      "title": "Voo direto + Hotel Exemplo Baixa, 10 noites",
+      "details": [
+        "Mesmos voos da oferta direta acima",
+        "Quarto triplo com café da manhã",
+        "Cancelamento grátis até 07/03",
+        "Traslado não incluído"
+      ],
+      "price": {
+        "amount": 25040,
+        "currency": "BRL",
+        "basis": "total",
+        "taxes_included": true
+      },
+      "status": "verified",
+      "url": "https://www.decolar.com/pacotes/",
+      "seen_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "id": "p2",
+      "provider": "CVC",
+      "title": "Pacotes para Lisboa em março",
+      "details": [
+        "O formulário de busca não aceita link preenchido: digite a viagem na página"
+      ],
+      "price": null,
+      "status": "unverified",
+      "url": "https://www.cvc.com.br/pacotes-turisticos"
+    }
+  ],
+  "comparison": {
+    "package_offer_id": "p1",
+    "flight_offer_id": "f1",
+    "lodging_offer_id": "h1",
+    "note": "A comparação usa os mesmos voos e o mesmo hotel nos dois lados. O pacote sai R$ 1.140 mais barato neste retrato."
+  },
+  "not_recommended": [
+    {
+      "title": "GRU → LIS ida e volta por R$ 1.490",
+      "seller": "milhas-exemplo (perfil em rede social)",
+      "price_claimed": "R$ 1.490 por pessoa",
+      "reasons": [
+        "Preço 60% abaixo de todas as outras fontes consultadas.",
+        "Pagamento só por Pix para uma pessoa física.",
+        "Sem CNPJ e sem registro no Cadastur.",
+        "Bilhete emitido com milhas de terceiros: o programa da companhia pode cancelar a passagem."
+      ]
+    }
+  ],
+  "search_links": [
+    {
+      "id": "google-flights",
+      "provider": "Google Flights",
+      "category": "flights",
+      "kind": "metasearch",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&hl=pt-BR&gl=BR&curr=BRL",
+      "prefill": "search",
+      "prefilled": [
+        "route",
+        "dates",
+        "travellers",
+        "cabin",
+        "stops",
+        "currency"
+      ],
+      "verified": "2026-12-03",
+      "notes": []
+    },
+    {
+      "id": "skyscanner",
+      "provider": "Skyscanner",
+      "category": "flights",
+      "kind": "metasearch",
+      "url": "https://www.skyscanner.com.br/transporte/passagens-aereas/gru/lis/270310/270320/?adultsv2=2&childrenv2=7&cabinclass=economy&rtn=1",
+      "prefill": "search",
+      "prefilled": [
+        "route",
+        "dates",
+        "travellers",
+        "cabin"
+      ],
+      "verified": "2026-12-03",
+      "notes": []
+    },
+    {
+      "id": "kayak",
+      "provider": "KAYAK",
+      "category": "flights",
+      "kind": "metasearch",
+      "url": "https://www.kayak.com.br/flights/GRU-LIS/2027-03-10/2027-03-20/2adults/children-7?sort=bestflight_a",
+      "prefill": "search",
+      "prefilled": [
+        "route",
+        "dates",
+        "travellers",
+        "cabin"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "O site pode pedir uma confirmação de que você é uma pessoa antes dos resultados."
+      ]
+    },
+    {
+      "id": "decolar",
+      "provider": "Decolar / Despegar",
+      "category": "flights",
+      "kind": "ota",
+      "url": "https://www.decolar.com/shop/flights/results/roundtrip/GRU/LIS/2027-03-10/2027-03-20/2/1/0",
+      "prefill": "search",
+      "prefilled": [
+        "route",
+        "dates",
+        "travellers"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Se a página responder \"não encontramos resultados\" na primeira carga, busque de novo ali: aconteceu duas vezes na conferência e funcionou na segunda tentativa."
+      ]
+    },
+    {
+      "id": "latam",
+      "provider": "LATAM Airlines",
+      "category": "flights",
+      "kind": "airline",
+      "url": "https://www.latamairlines.com/br/pt/oferta-voos?origin=GRU&outbound=2027-03-10T12%3A00%3A00.000Z&destination=LIS&inbound=2027-03-20T12%3A00%3A00.000Z&adt=2&chd=1&inf=0&trip=RT&cabin=Economy&redemption=false&sort=RECOMMENDED",
+      "prefill": "search",
+      "prefilled": [
+        "route",
+        "dates",
+        "travellers"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Site da companhia: só serve se a LATAM voar nessa rota."
+      ]
+    },
+    {
+      "id": "gol",
+      "provider": "GOL",
+      "category": "flights",
+      "kind": "airline",
+      "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=br&tipo=DF&de=GRU&para=LIS&ida=10-03-2027&volta=20-03-2027&ADT=2&CHD=1&INF=0",
+      "prefill": "search",
+      "prefilled": [
+        "route",
+        "dates",
+        "travellers"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Site da companhia: só serve se a GOL voar nessa rota."
+      ]
+    },
+    {
+      "id": "azul",
+      "provider": "Azul",
+      "category": "flights",
+      "kind": "airline",
+      "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GRU&c[0].std=03/10/2027&c[0].as=LIS&c[1].ds=LIS&c[1].std=03/20/2027&c[1].as=GRU&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
+      "prefill": "search",
+      "prefilled": [
+        "route",
+        "dates",
+        "adults"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Só os adultos vão preenchidos: adicione as crianças na página.",
+        "Site da companhia: só serve se a Azul voar nessa rota.",
+        "A Azul lista aeroportos específicos (por exemplo VCP em vez de GRU): troque na página se precisar."
+      ]
+    },
+    {
+      "id": "google-hotels",
+      "provider": "Google Hotels",
+      "category": "lodging",
+      "kind": "metasearch",
+      "url": "https://www.google.com/travel/search?q=hot%C3%A9is%20em%20Lisboa%20de%2010%20a%2020%20de%20mar%C3%A7o%20de%202027&hl=pt-BR&gl=BR&curr=BRL",
+      "prefill": "search",
+      "prefilled": [
+        "destination",
+        "dates",
+        "currency"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Hóspedes não preenchidos (a página abre com 2): ajuste na página."
+      ]
+    },
+    {
+      "id": "booking",
+      "provider": "Booking.com",
+      "category": "lodging",
+      "kind": "ota",
+      "url": "https://www.booking.com/searchresults.pt-br.html?ss=Lisboa&checkin=2027-03-10&checkout=2027-03-20&group_adults=2&group_children=1&no_rooms=1&selected_currency=BRL&age=7",
+      "prefill": "search",
+      "prefilled": [
+        "destination",
+        "dates",
+        "travellers",
+        "rooms",
+        "currency"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Filtros não preenchidos (4+ estrelas, cancelamento grátis): aplique na página."
+      ]
+    },
+    {
+      "id": "airbnb",
+      "provider": "Airbnb",
+      "category": "lodging",
+      "kind": "rental",
+      "url": "https://www.airbnb.com.br/s/Lisboa/homes?checkin=2027-03-10&checkout=2027-03-20&adults=2&children=1",
+      "prefill": "search",
+      "prefilled": [
+        "destination",
+        "dates",
+        "travellers"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Os preços aparecem na moeda que o Airbnb escolhe para a sua região."
+      ]
+    },
+    {
+      "id": "hotels-com",
+      "provider": "Hoteis.com / Hotels.com",
+      "category": "lodging",
+      "kind": "ota",
+      "url": "https://www.hoteis.com/Hotel-Search?destination=Lisboa&startDate=2027-03-10&endDate=2027-03-20&rooms=1&adults=2&children=1_7",
+      "prefill": "search",
+      "prefilled": [
+        "destination",
+        "dates",
+        "travellers",
+        "rooms"
+      ],
+      "verified": "2026-12-03",
+      "notes": [
+        "Filtros não preenchidos (4+ estrelas, cancelamento grátis): aplique na página."
+      ]
+    },
+    {
+      "id": "decolar-pacotes",
+      "provider": "Decolar Pacotes",
+      "category": "package",
+      "kind": "ota",
+      "url": "https://www.decolar.com/pacotes/",
+      "prefill": "none",
+      "prefilled": [],
+      "verified": "2026-12-03",
+      "notes": [
+        "Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali."
+      ]
+    },
+    {
+      "id": "cvc",
+      "provider": "CVC",
+      "category": "package",
+      "kind": "operator",
+      "url": "https://www.cvc.com.br/pacotes-turisticos",
+      "prefill": "none",
+      "prefilled": [],
+      "verified": "2026-12-03",
+      "notes": [
+        "Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali."
+      ]
+    },
+    {
+      "id": "azul-viagens",
+      "provider": "Azul Viagens",
+      "category": "package",
+      "kind": "operator",
+      "url": "https://www.azulviagens.com.br/",
+      "prefill": "none",
+      "prefilled": [],
+      "verified": "2026-12-03",
+      "notes": [
+        "Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali."
+      ]
+    },
+    {
+      "id": "kayak-packages",
+      "provider": "KAYAK Packages",
+      "category": "package",
+      "kind": "metasearch",
+      "url": "https://www.kayak.com.br/packages",
+      "prefill": "none",
+      "prefilled": [],
+      "verified": "2026-12-03",
+      "notes": [
+        "Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali."
+      ]
+    }
+  ],
+  "before_you_buy": [
+    {
+      "text": "Passagem comprada com 7 dias ou mais de antecedência pode ser cancelada sem custo em até 24 horas depois do recebimento do comprovante (Resolução ANAC 400, art. 11).",
+      "source_name": "ANAC, Resolução 400/2016",
+      "source_url": "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/resolucoes-2016/resolucao-no-400-13-12-2016",
+      "read_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "text": "Exigências de passaporte, visto e saúde para Portugal não foram lidas nesta amostra. Consulte a página de documentação de viagem da IATA e o consulado antes de pagar.",
+      "source_name": "IATA, Travel documentation",
+      "source_url": "https://www.iata.org/en/services/compliance/timatic/travel-documentation/",
+      "read_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "text": "Antes de comprar de uma agência brasileira, confira o cadastro dela no Cadastur, o registro do Ministério do Turismo.",
+      "source_name": "Cadastur",
+      "source_url": "https://cadastur.turismo.gov.br/",
+      "read_at": null
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Voos, busca GRU–LIS",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&hl=pt-BR&gl=BR&curr=BRL",
+      "seen_at": "2026-12-03T17:32:00-03:00",
+      "note": "Lista de resultados aberta"
+    },
+    {
+      "name": "Skyscanner, busca GRU–LIS",
+      "url": "https://www.skyscanner.com.br/transporte/passagens-aereas/gru/lis/270310/270320/?adultsv2=2&childrenv2=7&cabinclass=economy&rtn=1",
+      "seen_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "name": "Booking.com, busca Lisboa",
+      "url": "https://www.booking.com/searchresults.pt-br.html?ss=Lisboa&checkin=2027-03-10&checkout=2027-03-20&group_adults=2&group_children=1&no_rooms=1&selected_currency=BRL&age=7",
+      "seen_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "name": "Hoteis.com, busca Lisboa",
+      "url": "https://www.hoteis.com/Hotel-Search?destination=Lisboa&startDate=2027-03-10&endDate=2027-03-20&rooms=1&adults=2&children=1_7",
+      "seen_at": "2026-12-03T17:32:00-03:00"
+    },
+    {
+      "name": "Decolar, pacotes",
+      "url": "https://www.decolar.com/pacotes/",
+      "seen_at": "2026-12-03T17:32:00-03:00"
+    }
+  ],
+  "not_verified": [
+    "Decolar: a página pediu confirmação de usuário, então nenhum preço foi lido lá.",
+    "Airbnb: os totais exibidos não incluíam todas as taxas.",
+    "CVC: sem link de busca preenchido; nenhum preço lido."
+  ]
+}

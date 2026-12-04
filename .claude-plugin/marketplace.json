@@ -1,0 +1,16 @@
+{
+  "name": "trip-scout",
+  "owner": {
+    "name": "lineuxyz",
+    "url": "https://github.com/lineuxyz"
+  },
+  "description": "Travel search for agents with sourced prices only: flights, lodging and packages, delivered as a report with links.",
+  "plugins": [
+    {
+      "name": "trip-scout",
+      "source": "./",
+      "description": "Search flights, lodging and packages on vetted sites; every price is labelled by how it was read; output is a chat summary, Markdown, HTML and PDF. Never books or pays.",
+      "version": "1.0.0"
+    }
+  ]
+}

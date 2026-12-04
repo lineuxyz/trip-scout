@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="trip-scout: travel search for agents, with sourced prices and a report to keep">
+  <rect width="1280" height="320" fill="#F5F3ED"/>
+  <rect width="1280" height="10" fill="#1E5B4B"/>
+  <g fill="none" stroke="#1B1F1D" stroke-width="3">
+    <path d="M900 214 C 960 96, 1080 96, 1140 214" stroke-dasharray="2 14" stroke-linecap="round"/>
+  </g>
+  <circle cx="900" cy="214" r="11" fill="#1B1F1D"/>
+  <circle cx="1140" cy="214" r="11" fill="#1E5B4B"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#5D6460" letter-spacing="3">
+    <text x="874" y="254">GRU</text>
+    <text x="1118" y="254">LIS</text>
+  </g>
+  <g transform="translate(996 104)">
+    <rect width="48" height="26" fill="#1B1F1D"/>
+    <path d="M12 13 l8 8 l16 -16" fill="none" stroke="#F5F3ED" stroke-width="4"/>
+  </g>
+  <text x="96" y="170" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', Palatino, serif" font-size="96" font-weight="700" fill="#1B1F1D" letter-spacing="-2">trip-scout</text>
+  <text x="100" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#4A4F4B">Flights, stays and packages. Every price says where it came from.</text>
+  <rect x="100" y="250" width="64" height="6" fill="#1E5B4B"/>
+</svg>

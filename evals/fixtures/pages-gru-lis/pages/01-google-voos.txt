@@ -1,0 +1,19 @@
+URL: https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&hl=pt-BR&gl=BR&curr=BRL
+Página aberta em: 2026-12-03 17:32 (horário de Brasília)
+Site: Google Voos, texto copiado da página de resultados
+Aviso: dados fictícios, criados para o teste deste pacote. As companhias "Exemplo" e "Modelo" não existem.
+
+São Paulo (GRU) → Lisboa (LIS) · 10 mar. – 20 mar. 2027 · 2 adultos, 1 criança · Econômica
+Preços em BRL. Total para os 3 passageiros, ida e volta, com taxas.
+
+1. Aérea Exemplo · voo direto
+   Ida: qua. 10/03, 23:15 → 12:10 (+1), 9h55
+   Volta: sáb. 20/03, 13:40 → 20:00, 10h20
+   1 mala de 23 kg por adulto incluída
+   R$ 14.980
+
+2. Linhas Aéreas Modelo · 1 conexão em Madri (MAD), 2h40
+   Ida: qua. 10/03, 15:05 → 06:50 (+1), 12h45
+   Volta: sáb. 20/03, 09:10 → 19:35, 13h25
+   Só bagagem de mão
+   R$ 13.260

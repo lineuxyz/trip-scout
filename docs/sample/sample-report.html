@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="trip-scout">
+<title>São Paulo → Lisboa · Relatório de busca de viagem</title>
+<style>
+:root { --ink: #1b1f1d; --muted: #5d6460; --line: #d8d5cc; --wash: #f5f3ed; --accent: #1e5b4b; --paper: #ffffff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+@page { size: A4; margin: 13mm 14mm 15mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: #e9e6df; color: var(--ink); font: 9.6pt/1.45 var(--sans); }
+.sheet { background: var(--paper); max-width: 210mm; margin: 8mm auto; padding: 13mm 14mm 15mm; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: var(--accent); }
+
+.ribbon { background: var(--ink); color: #fff; font-size: 8.4pt; letter-spacing: .02em; padding: 2.2mm 4mm; margin-bottom: 4mm; }
+.cover { background: var(--wash); border-top: 1.6mm solid var(--accent); padding: 5mm 8mm 4.5mm; }
+.brand { display: flex; align-items: center; gap: 2.4mm; color: var(--accent); font-size: 8.4pt; letter-spacing: .12em; text-transform: uppercase; }
+.mark { width: 5.2mm; height: 5.2mm; }
+.brandname { font-weight: 700; }
+.eyebrow { color: var(--muted); border-left: .3mm solid var(--line); padding-left: 2.4mm; }
+h1 { font: 600 27pt/1.12 var(--serif); letter-spacing: -.01em; margin-top: 3.6mm; }
+.codes { font-size: 10pt; letter-spacing: .16em; color: var(--muted); margin-top: 1.6mm; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm 7mm; margin-top: 5mm; padding-top: 4mm; border-top: .3mm solid var(--line); }
+.fact dt { font-size: 7.4pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.fact dd { font-size: 10.4pt; font-weight: 600; margin-top: .8mm; }
+
+.toc { margin-top: 4mm; padding-bottom: 3mm; border-bottom: .3mm solid var(--line); }
+.toctitle { font-size: 7.4pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 2mm; }
+.toc ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2mm 7mm; }
+.toc a { color: var(--ink); text-decoration: none; font-size: 8.8pt; }
+.num { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 700; font-size: .78em; letter-spacing: .06em; margin-right: 2.2mm; }
+
+.context { margin-top: 5mm; padding: 3mm 0 3.4mm; border-top: .3mm solid var(--line); border-bottom: .3mm solid var(--line); font-size: 8.8pt; break-inside: avoid; page-break-inside: avoid; }
+.prefs { margin-bottom: 2.6mm; font-size: 8.4pt; }
+.prefslabel { font: 700 7.4pt/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-right: 2mm; }
+.boxes { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6mm; }
+.box h3 { font: 700 7.4pt/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.6mm; }
+.plain li { padding-left: 3.4mm; position: relative; margin-top: .9mm; }
+.plain li::before { content: ""; position: absolute; left: 0; top: .62em; width: 1.5mm; height: .3mm; background: var(--accent); }
+.legend li { margin-top: 1.5mm; font-size: 8.2pt; color: var(--muted); }
+.legend li:first-child { margin-top: 0; }
+.legend .chip { font-size: 6.4pt; padding: .3mm 1.4mm; margin-right: 1mm; }
+
+section { margin-top: 7mm; }
+h2 { font: 600 15.5pt/1.2 var(--serif); padding-bottom: 2mm; border-bottom: .5mm solid var(--ink); break-after: avoid; page-break-after: avoid; }
+h2 .num { font-family: var(--sans); font-size: 8.4pt; vertical-align: .22em; }
+section h3 { font: 700 10pt/1.3 var(--sans); margin-top: 5mm; break-after: avoid; page-break-after: avoid; }
+
+.cards { display: grid; gap: 4mm; margin-top: 3.4mm; }
+.cards-1 { grid-template-columns: 1fr; } .cards-2 { grid-template-columns: 1fr 1fr; } .cards-3 { grid-template-columns: 1fr 1fr 1fr; }
+.card { border: .3mm solid var(--line); border-top: .9mm solid var(--accent); padding: 3.6mm 4mm; break-inside: avoid; page-break-inside: avoid; display: flex; flex-direction: column; }
+.cardlabel { font-size: 7.4pt; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+.card h3 { font: 600 11.4pt/1.25 var(--serif); margin-top: 1.4mm; }
+.cardprice { margin-top: 2.6mm; }
+.why { color: var(--muted); font-size: 8.8pt; margin-top: 2mm; flex: 1; }
+.cardfoot { margin-top: 3mm; display: flex; justify-content: space-between; align-items: center; gap: 2mm; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 2mm; }
+thead { display: table-header-group; }
+th { text-align: left; font-size: 7.4pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding: 2.4mm 3mm 2mm 0; border-bottom: .3mm solid var(--line); }
+td { vertical-align: top; padding: 3.6mm 3mm 3.6mm 0; border-bottom: .3mm solid var(--line); }
+tr { break-inside: avoid; page-break-inside: avoid; }
+th:last-child, td:last-child { padding-right: 0; text-align: right; white-space: nowrap; }
+.offers .what { width: 52%; } .offers .price { width: 21%; } .offers .status { width: 13%; }
+.links .what { width: 36%; }
+.links td { padding-top: 2.6mm; padding-bottom: 2.6mm; }
+.links .details { margin-top: .8mm; color: var(--muted); font-size: 8.2pt; }
+.provider { display: block; font-size: 7.4pt; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin-bottom: .6mm; }
+.what strong { font-size: 10.4pt; }
+.details { margin-top: 1.2mm; color: #333937; font-size: 8.8pt; }
+.details li { margin-top: .5mm; }
+.notes { margin-top: 1.4mm; font-size: 8.6pt; color: var(--muted); font-style: italic; }
+.meta { margin-top: 1.2mm; font-size: 7.8pt; color: var(--muted); }
+.amount { display: block; font: 600 12.4pt/1.15 var(--serif); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pricedetail { display: block; font-size: 7.8pt; color: var(--muted); margin-top: .7mm; }
+.sampletag { display: inline-block; font-size: 6.6pt; letter-spacing: .1em; text-transform: uppercase; border: .25mm solid var(--muted); color: var(--muted); padding: 0 1.2mm; margin-top: .8mm; }
+.noprice { font-size: 8.6pt; color: var(--muted); }
+.chip { display: inline-block; font-size: 7.2pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .7mm 2mm; border: .35mm solid var(--ink); white-space: nowrap; }
+.chip-verified { background: var(--ink); color: #fff; }
+.chip-quoted { background: #fff; color: var(--ink); }
+.chip-unverified { background: #fff; color: var(--muted); border-style: dashed; border-color: var(--muted); }
+.open { font-weight: 700; font-size: 8.8pt; text-decoration: underline; text-underline-offset: .6mm; }
+.source { text-decoration: underline; text-underline-offset: .6mm; }
+.nolink { color: var(--muted); }
+.empty, .intro { margin-top: 3mm; color: var(--muted); }
+
+.compare td { padding: 3mm 0; }
+.compare .total td { border-bottom: .5mm solid var(--ink); }
+.reject { margin-top: 4mm; padding: 4mm; border: .35mm dashed var(--muted); break-inside: avoid; page-break-inside: avoid; }
+.reject h3 { margin-top: 0; }
+.reasonlabel { font-size: 7.4pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-top: 2mm; }
+.advice li { margin-top: 3.4mm; padding-left: 4mm; border-left: .7mm solid var(--accent); break-inside: avoid; page-break-inside: avoid; }
+.sources { counter-reset: source; margin-top: 2mm; }
+.sources li { counter-increment: source; margin-top: 1.8mm; padding-left: 7mm; position: relative; break-inside: avoid; page-break-inside: avoid; }
+.sources li::before { content: counter(source, decimal-leading-zero); position: absolute; left: 0; color: var(--accent); font-weight: 700; font-size: 7.8pt; top: .15em; }
+.sources .meta { font-size: 7.8pt; }
+.foot { margin-top: 10mm; padding-top: 3.5mm; border-top: .3mm solid var(--line); color: var(--muted); font-size: 7.8pt; break-inside: avoid; page-break-inside: avoid; }
+.by { margin-top: 1.6mm; letter-spacing: .08em; text-transform: uppercase; font-size: 6.8pt; }
+
+@media print {
+  body { background: none; }
+  .sheet { margin: 0; padding: 0; max-width: none; }
+}
+@media screen and (max-width: 720px) {
+  .sheet { margin: 0; padding: 6mm 5mm; }
+  .facts, .toc ol, .cards-2, .cards-3 { grid-template-columns: 1fr; }
+  .boxes { grid-auto-flow: row; }
+  .offers thead { display: none; }
+  .offers td { display: block; width: auto !important; border: 0; padding: 1mm 0; text-align: left !important; }
+  .offers tr { display: block; padding: 3mm 0; border-bottom: .3mm solid var(--line); }
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+<p class="ribbon">Dados de exemplo: preços, horários e hotéis fictícios. Os links de busca são reais.</p><header class="cover">
+<div class="brand"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16.6 7.4 13.4 13.4 7.4 16.6 10.6 10.6z" fill="currentColor"/></svg><span class="brandname">trip-scout</span><span class="eyebrow">Relatório de busca de viagem</span></div>
+<h1>São Paulo → Lisboa</h1>
+<p class="codes">GRU – LIS</p>
+<dl class="facts"><div class="fact"><dt>Datas</dt><dd>10 – 20 de mar. de 2027</dd></div><div class="fact"><dt>Viajantes</dt><dd>2 adultos, 1 criança (idades: 7), 1 quarto</dd></div><div class="fact"><dt>Pedido</dt><dd>Pacote</dd></div><div class="fact"><dt>Orçamento</dt><dd>R$ 30.000 (total)</dd></div><div class="fact"><dt>Preços vistos em</dt><dd>3 de dez. de 2026, 17:40 BRT</dd></div></dl>
+</header>
+<nav class="toc" aria-label="Neste relatório"><p class="toctitle">Neste relatório</p><ol><li><a href="#picks"><span class="num">01</span>Melhores opções</a></li><li><a href="#flights"><span class="num">02</span>Passagens</a></li><li><a href="#lodging"><span class="num">03</span>Hospedagem</a></li><li><a href="#packages"><span class="num">04</span>Pacotes</a></li><li><a href="#comparison"><span class="num">05</span>Pacote ou compra separada</a></li><li><a href="#not-recommended"><span class="num">06</span>Ofertas não recomendadas</a></li><li><a href="#search-links"><span class="num">07</span>Buscas prontas para abrir</a></li><li><a href="#before-you-buy"><span class="num">08</span>Antes de comprar</a></li><li><a href="#not-verified"><span class="num">09</span>O que não foi possível verificar</a></li><li><a href="#sources"><span class="num">10</span>Fontes consultadas</a></li></ol></nav>
+<section id="picks"><h2><span class="num">01</span>Melhores opções</h2><div class="cards cards-3"><article class="card">
+<p class="cardlabel">Mais barata</p>
+<h3>GRU → LIS com 1 conexão em Madri</h3>
+<p class="cardprice"><span class="amount">R$ 13.260</span><span class="sampletag">exemplo</span><span class="pricedetail">total, taxas incluídas</span></p>
+<p class="why">Menor total para os três viajantes, com uma conexão de 2h40 em Madri.</p>
+<p class="cardfoot"><span class="chip chip-verified">Verificado</span> <a class="open" href="https://www.skyscanner.com.br/transporte/passagens-aereas/gru/lis/270310/270320/?adultsv2=2&amp;childrenv2=7&amp;cabinclass=economy&amp;rtn=1" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></p>
+</article><article class="card">
+<p class="cardlabel">Mais rápida</p>
+<h3>GRU → LIS direto, ida e volta</h3>
+<p class="cardprice"><span class="amount">R$ 14.980</span><span class="sampletag">exemplo</span><span class="pricedetail">total, taxas incluídas</span></p>
+<p class="why">Voo direto de 9h55 na ida e 10h20 na volta.</p>
+<p class="cardfoot"><span class="chip chip-verified">Verificado</span> <a class="open" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&amp;hl=pt-BR&amp;gl=BR&amp;curr=BRL" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></p>
+</article><article class="card">
+<p class="cardlabel">Melhor custo-benefício</p>
+<h3>Voo direto + Hotel Exemplo Baixa, 10 noites</h3>
+<p class="cardprice"><span class="amount">R$ 25.040</span><span class="sampletag">exemplo</span><span class="pricedetail">total, taxas incluídas</span></p>
+<p class="why">Voo direto mais hotel 4 estrelas com cancelamento grátis, R$ 1.140 abaixo da compra separada equivalente.</p>
+<p class="cardfoot"><span class="chip chip-verified">Verificado</span> <a class="open" href="https://www.decolar.com/pacotes/" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></p>
+</article></div></section>
+<div class="context"><p class="prefs"><span class="prefslabel">Preferências da busca</span> econômica · qualquer número de escalas · 1 mala despachada · datas exatas</p><div class="boxes"><div class="box"><h3>Premissas</h3><ul class="plain"><li>Classe econômica, porque a cabine não foi informada.</li><li>Um quarto para os três viajantes.</li><li>Uma mala despachada por adulto.</li></ul></div><div class="box"><h3>Como os preços foram coletados</h3><p>Navegador: páginas de resultado abertas e lidas. Nesta amostra os valores foram inventados para mostrar o formato; em uma busca real cada preço vem da página aberta.</p></div><div class="box"><h3>Situação</h3><ul class="legend"><li><span class="chip chip-verified">Verificado</span> lido na página do próprio fornecedor nesta busca</li><li><span class="chip chip-quoted">Citado</span> informado por terceiros</li><li><span class="chip chip-unverified">Não verificado</span> sem preço confirmado: abra o link</li></ul></div></div></div>
+<section id="flights"><h2><span class="num">02</span>Passagens</h2><table class="offers"><thead><tr><th>Oferta</th><th>Preço</th><th>Situação</th><th>Link</th></tr></thead>
+<tbody><tr>
+<td class="what"><span class="provider">Companhia Aérea Exemplo</span><strong>GRU → LIS direto, ida e volta</strong><ul class="details"><li>Ida qua. 10/03: 23:15 → 12:10 (+1), 9h55, sem escalas</li><li>Volta sáb. 20/03: 13:40 → 20:00, 10h20, sem escalas</li><li>1 mala de 23 kg por adulto incluída</li></ul>
+<p class="notes">Tarifa com remarcação paga; reembolso não incluído.</p><p class="meta">Visto em 3 de dez. de 2026, 17:32 BRT</p></td>
+<td class="price"><span class="amount">R$ 14.980</span><span class="sampletag">exemplo</span><span class="pricedetail">total, taxas incluídas</span></td>
+<td class="status"><span class="chip chip-verified">Verificado</span></td>
+<td class="go"><a class="open" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&amp;hl=pt-BR&amp;gl=BR&amp;curr=BRL" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr><tr>
+<td class="what"><span class="provider">Linhas Aéreas Modelo</span><strong>GRU → LIS com 1 conexão em Madri</strong><ul class="details"><li>Ida qua. 10/03: 15:05 → 06:50 (+1), 12h45, conexão de 2h40 em MAD</li><li>Volta sáb. 20/03: 09:10 → 19:35, 13h25, conexão de 3h05 em MAD</li><li>Só bagagem de mão: mala despachada cobrada à parte</li></ul>
+<p class="meta">Visto em 3 de dez. de 2026, 17:32 BRT</p></td>
+<td class="price"><span class="amount">R$ 13.260</span><span class="sampletag">exemplo</span><span class="pricedetail">total, taxas incluídas</span></td>
+<td class="status"><span class="chip chip-verified">Verificado</span></td>
+<td class="go"><a class="open" href="https://www.skyscanner.com.br/transporte/passagens-aereas/gru/lis/270310/270320/?adultsv2=2&amp;childrenv2=7&amp;cabinclass=economy&amp;rtn=1" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr><tr>
+<td class="what"><span class="provider">Blog de promoções Exemplo</span><strong>GRU → LIS em março a partir de R$ 3.890 por pessoa</strong><ul class="details"><li>Publicação de 01/12 com datas flexíveis em março</li><li>Sem horários nem regras de bagagem na publicação</li></ul>
+<p class="notes">Preço informado por terceiro. Não foi encontrado nas datas pedidas.</p><p class="meta">Citado por: Blog de promoções Exemplo · Visto em 3 de dez. de 2026, 17:20 BRT</p></td>
+<td class="price"><span class="amount">R$ 3.890</span><span class="sampletag">exemplo</span><span class="pricedetail">por pessoa, taxas não informadas</span></td>
+<td class="status"><span class="chip chip-quoted">Citado</span></td>
+<td class="go"><a class="open" href="https://www.kayak.com.br/flights/GRU-LIS/2027-03-10/2027-03-20/2adults/children-7?sort=bestflight_a" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr><tr>
+<td class="what"><span class="provider">Decolar</span><strong>GRU → LIS, ida e volta</strong><ul class="details"><li>A página pediu confirmação de usuário antes dos resultados</li></ul>
+</td>
+<td class="price"><span class="noprice">Preço não verificado. Abra o link.</span></td>
+<td class="status"><span class="chip chip-unverified">Não verificado</span></td>
+<td class="go"><a class="open" href="https://www.decolar.com/shop/flights/results/roundtrip/GRU/LIS/2027-03-10/2027-03-20/2/1/0" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr></tbody></table></section>
+<section id="lodging"><h2><span class="num">03</span>Hospedagem</h2><table class="offers"><thead><tr><th>Oferta</th><th>Preço</th><th>Situação</th><th>Link</th></tr></thead>
+<tbody><tr>
+<td class="what"><span class="provider">Hotel Exemplo Baixa (site próprio)</span><strong>Hotel Exemplo Baixa, 4 estrelas</strong><ul class="details"><li>Quarto triplo, 10 noites</li><li>Café da manhã incluído</li><li>Cancelamento grátis até 07/03</li></ul>
+<p class="meta">Visto em 3 de dez. de 2026, 17:32 BRT</p></td>
+<td class="price"><span class="amount">R$ 11.200</span><span class="sampletag">exemplo</span><span class="pricedetail">total, taxas incluídas</span></td>
+<td class="status"><span class="chip chip-verified">Verificado</span></td>
+<td class="go"><a class="open" href="https://www.booking.com/searchresults.pt-br.html?ss=Lisboa&amp;checkin=2027-03-10&amp;checkout=2027-03-20&amp;group_adults=2&amp;group_children=1&amp;no_rooms=1&amp;selected_currency=BRL&amp;age=7" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr><tr>
+<td class="what"><span class="provider">Pousada Modelo Alfama</span><strong>Pousada Modelo Alfama, 3 estrelas</strong><ul class="details"><li>Quarto familiar, 10 noites</li><li>Sem café da manhã</li><li>Não reembolsável</li></ul>
+<p class="notes">Taxa turística municipal cobrada no hotel, fora deste valor.</p><p class="meta">Visto em 3 de dez. de 2026, 17:32 BRT</p></td>
+<td class="price"><span class="amount">R$ 842</span><span class="sampletag">exemplo</span><span class="pricedetail">por noite, sem taxas</span></td>
+<td class="status"><span class="chip chip-verified">Verificado</span></td>
+<td class="go"><a class="open" href="https://www.hoteis.com/Hotel-Search?destination=Lisboa&amp;startDate=2027-03-10&amp;endDate=2027-03-20&amp;rooms=1&amp;adults=2&amp;children=1_7" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr><tr>
+<td class="what"><span class="provider">Airbnb</span><strong>Apartamentos inteiros em Lisboa</strong><ul class="details"><li>A lista abriu, mas os totais não incluíam a taxa de limpeza</li></ul>
+</td>
+<td class="price"><span class="noprice">Preço não verificado. Abra o link.</span></td>
+<td class="status"><span class="chip chip-unverified">Não verificado</span></td>
+<td class="go"><a class="open" href="https://www.airbnb.com.br/s/Lisboa/homes?checkin=2027-03-10&amp;checkout=2027-03-20&amp;adults=2&amp;children=1" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr></tbody></table></section>
+<section id="packages"><h2><span class="num">04</span>Pacotes</h2><table class="offers"><thead><tr><th>Oferta</th><th>Preço</th><th>Situação</th><th>Link</th></tr></thead>
+<tbody><tr>
+<td class="what"><span class="provider">Operadora Exemplo</span><strong>Voo direto + Hotel Exemplo Baixa, 10 noites</strong><ul class="details"><li>Mesmos voos da oferta direta acima</li><li>Quarto triplo com café da manhã</li><li>Cancelamento grátis até 07/03</li><li>Traslado não incluído</li></ul>
+<p class="meta">Visto em 3 de dez. de 2026, 17:32 BRT</p></td>
+<td class="price"><span class="amount">R$ 25.040</span><span class="sampletag">exemplo</span><span class="pricedetail">total, taxas incluídas</span></td>
+<td class="status"><span class="chip chip-verified">Verificado</span></td>
+<td class="go"><a class="open" href="https://www.decolar.com/pacotes/" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr><tr>
+<td class="what"><span class="provider">CVC</span><strong>Pacotes para Lisboa em março</strong><ul class="details"><li>O formulário de busca não aceita link preenchido: digite a viagem na página</li></ul>
+</td>
+<td class="price"><span class="noprice">Preço não verificado. Abra o link.</span></td>
+<td class="status"><span class="chip chip-unverified">Não verificado</span></td>
+<td class="go"><a class="open" href="https://www.cvc.com.br/pacotes-turisticos" rel="noopener noreferrer">Abrir oferta<span aria-hidden="true"> →</span></a></td>
+</tr></tbody></table></section>
+<section id="comparison"><h2><span class="num">05</span>Pacote ou compra separada</h2><table class="compare"><tbody><tr class=""><td><strong>Pacote</strong><span class="pricedetail">Voo direto + Hotel Exemplo Baixa, 10 noites</span></td><td class="price"><span class="amount">R$ 25.040</span></td></tr><tr class=""><td><strong>Passagens + hospedagem separadas</strong><span class="pricedetail">GRU → LIS direto, ida e volta + Hotel Exemplo Baixa, 4 estrelas</span></td><td class="price"><span class="amount">R$ 26.180</span></td></tr><tr class="total"><td><strong>Diferença</strong></td><td class="price"><span class="amount">R$ 1.140</span></td></tr></tbody></table><p class="notes">A comparação usa os mesmos voos e o mesmo hotel nos dois lados. O pacote sai R$ 1.140 mais barato neste retrato.</p></section>
+<section id="not-recommended"><h2><span class="num">06</span>Ofertas não recomendadas</h2><article class="reject">
+<h3>GRU → LIS ida e volta por R$ 1.490</h3>
+<p class="meta">milhas-exemplo (perfil em rede social) · R$ 1.490 por pessoa</p>
+<p class="reasonlabel">Motivos</p><ul class="plain"><li>Preço 60% abaixo de todas as outras fontes consultadas.</li><li>Pagamento só por Pix para uma pessoa física.</li><li>Sem CNPJ e sem registro no Cadastur.</li><li>Bilhete emitido com milhas de terceiros: o programa da companhia pode cancelar a passagem.</li></ul>
+</article></section>
+<section id="search-links"><h2><span class="num">07</span>Buscas prontas para abrir</h2><p class="intro">Cada link abre a busca no site, já preenchida com o que a coluna &quot;Preenchido&quot; indica. Os preços podem ter mudado desde este relatório.</p><h3>Passagens</h3>
+<table class="links"><thead><tr><th>Onde</th><th>Preenchido</th><th>Link</th></tr></thead><tbody>
+<tr><td class="what"><strong>Google Flights</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>rota, datas, viajantes, cabine, escalas, moeda</td><td class="go"><a class="open" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&amp;hl=pt-BR&amp;gl=BR&amp;curr=BRL" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>Skyscanner</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>rota, datas, viajantes, cabine</td><td class="go"><a class="open" href="https://www.skyscanner.com.br/transporte/passagens-aereas/gru/lis/270310/270320/?adultsv2=2&amp;childrenv2=7&amp;cabinclass=economy&amp;rtn=1" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>KAYAK</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>rota, datas, viajantes, cabine<ul class="details"><li>O site pode pedir uma confirmação de que você é uma pessoa antes dos resultados.</li></ul></td><td class="go"><a class="open" href="https://www.kayak.com.br/flights/GRU-LIS/2027-03-10/2027-03-20/2adults/children-7?sort=bestflight_a" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>Decolar / Despegar</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>rota, datas, viajantes<ul class="details"><li>Se a página responder &quot;não encontramos resultados&quot; na primeira carga, busque de novo ali: aconteceu duas vezes na conferência e funcionou na segunda tentativa.</li></ul></td><td class="go"><a class="open" href="https://www.decolar.com/shop/flights/results/roundtrip/GRU/LIS/2027-03-10/2027-03-20/2/1/0" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>LATAM Airlines</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>rota, datas, viajantes<ul class="details"><li>Site da companhia: só serve se a LATAM voar nessa rota.</li></ul></td><td class="go"><a class="open" href="https://www.latamairlines.com/br/pt/oferta-voos?origin=GRU&amp;outbound=2027-03-10T12%3A00%3A00.000Z&amp;destination=LIS&amp;inbound=2027-03-20T12%3A00%3A00.000Z&amp;adt=2&amp;chd=1&amp;inf=0&amp;trip=RT&amp;cabin=Economy&amp;redemption=false&amp;sort=RECOMMENDED" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>GOL</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>rota, datas, viajantes<ul class="details"><li>Site da companhia: só serve se a GOL voar nessa rota.</li></ul></td><td class="go"><a class="open" href="https://b2c.voegol.com.br/compra/busca-parceiros?pv=br&amp;tipo=DF&amp;de=GRU&amp;para=LIS&amp;ida=10-03-2027&amp;volta=20-03-2027&amp;ADT=2&amp;CHD=1&amp;INF=0" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>Azul</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>rota, datas, adultos<ul class="details"><li>Só os adultos vão preenchidos: adicione as crianças na página.</li><li>Site da companhia: só serve se a Azul voar nessa rota.</li><li>A Azul lista aeroportos específicos (por exemplo VCP em vez de GRU): troque na página se precisar.</li></ul></td><td class="go"><a class="open" href="https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GRU&amp;c[0].std=03/10/2027&amp;c[0].as=LIS&amp;c[1].ds=LIS&amp;c[1].std=03/20/2027&amp;c[1].as=GRU&amp;p[0].t=ADT&amp;p[0].c=2&amp;p[0].cp=false&amp;f.dl=3&amp;f.dr=3&amp;cc=BRL" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr>
+</tbody></table><h3>Hospedagem</h3>
+<table class="links"><thead><tr><th>Onde</th><th>Preenchido</th><th>Link</th></tr></thead><tbody>
+<tr><td class="what"><strong>Google Hotels</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>destino, datas, moeda<ul class="details"><li>Hóspedes não preenchidos (a página abre com 2): ajuste na página.</li></ul></td><td class="go"><a class="open" href="https://www.google.com/travel/search?q=hot%C3%A9is%20em%20Lisboa%20de%2010%20a%2020%20de%20mar%C3%A7o%20de%202027&amp;hl=pt-BR&amp;gl=BR&amp;curr=BRL" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>Booking.com</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>destino, datas, viajantes, quartos, moeda<ul class="details"><li>Filtros não preenchidos (4+ estrelas, cancelamento grátis): aplique na página.</li></ul></td><td class="go"><a class="open" href="https://www.booking.com/searchresults.pt-br.html?ss=Lisboa&amp;checkin=2027-03-10&amp;checkout=2027-03-20&amp;group_adults=2&amp;group_children=1&amp;no_rooms=1&amp;selected_currency=BRL&amp;age=7" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>Airbnb</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>destino, datas, viajantes<ul class="details"><li>Os preços aparecem na moeda que o Airbnb escolhe para a sua região.</li></ul></td><td class="go"><a class="open" href="https://www.airbnb.com.br/s/Lisboa/homes?checkin=2027-03-10&amp;checkout=2027-03-20&amp;adults=2&amp;children=1" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>Hoteis.com / Hotels.com</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>destino, datas, viajantes, quartos<ul class="details"><li>Filtros não preenchidos (4+ estrelas, cancelamento grátis): aplique na página.</li></ul></td><td class="go"><a class="open" href="https://www.hoteis.com/Hotel-Search?destination=Lisboa&amp;startDate=2027-03-10&amp;endDate=2027-03-20&amp;rooms=1&amp;adults=2&amp;children=1_7" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr>
+</tbody></table><h3>Pacotes</h3>
+<table class="links"><thead><tr><th>Onde</th><th>Preenchido</th><th>Link</th></tr></thead><tbody>
+<tr><td class="what"><strong>Decolar Pacotes</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>nada (abre o formulário)<ul class="details"><li>Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali.</li></ul></td><td class="go"><a class="open" href="https://www.decolar.com/pacotes/" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>CVC</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>nada (abre o formulário)<ul class="details"><li>Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali.</li></ul></td><td class="go"><a class="open" href="https://www.cvc.com.br/pacotes-turisticos" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>Azul Viagens</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>nada (abre o formulário)<ul class="details"><li>Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali.</li></ul></td><td class="go"><a class="open" href="https://www.azulviagens.com.br/" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr><tr><td class="what"><strong>KAYAK Packages</strong><p class="meta">modelo conferido em 3 de dez. de 2026</p></td>
+<td>nada (abre o formulário)<ul class="details"><li>Abre o formulário de busca de pacotes. Nada vai preenchido: digite a viagem ali.</li></ul></td><td class="go"><a class="open" href="https://www.kayak.com.br/packages" rel="noopener noreferrer">Abrir busca<span aria-hidden="true"> →</span></a></td></tr>
+</tbody></table></section>
+<section id="before-you-buy"><h2><span class="num">08</span>Antes de comprar</h2><ul class="advice"><li><p>Passagem comprada com 7 dias ou mais de antecedência pode ser cancelada sem custo em até 24 horas depois do recebimento do comprovante (Resolução ANAC 400, art. 11).</p>
+<p class="meta"><a class="source" href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/resolucoes-2016/resolucao-no-400-13-12-2016" rel="noopener noreferrer">ANAC, Resolução 400/2016<span aria-hidden="true"> →</span></a> · Visto em 3 de dez. de 2026, 17:32 BRT</p></li><li><p>Exigências de passaporte, visto e saúde para Portugal não foram lidas nesta amostra. Consulte a página de documentação de viagem da IATA e o consulado antes de pagar.</p>
+<p class="meta"><a class="source" href="https://www.iata.org/en/services/compliance/timatic/travel-documentation/" rel="noopener noreferrer">IATA, Travel documentation<span aria-hidden="true"> →</span></a> · Visto em 3 de dez. de 2026, 17:32 BRT</p></li><li><p>Antes de comprar de uma agência brasileira, confira o cadastro dela no Cadastur, o registro do Ministério do Turismo.</p>
+<p class="meta"><a class="source" href="https://cadastur.turismo.gov.br/" rel="noopener noreferrer">Cadastur<span aria-hidden="true"> →</span></a></p></li></ul></section>
+<section id="not-verified"><h2><span class="num">09</span>O que não foi possível verificar</h2><ul class="plain"><li>Decolar: a página pediu confirmação de usuário, então nenhum preço foi lido lá.</li><li>Airbnb: os totais exibidos não incluíam todas as taxas.</li><li>CVC: sem link de busca preenchido; nenhum preço lido.</li></ul></section>
+<section id="sources"><h2><span class="num">10</span>Fontes consultadas</h2><ol class="sources"><li><a class="source" href="https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTEwagcIARIDR1JVcgcIARIDTElTGh4SCjIwMjctMDMtMjBqBwgBEgNMSVNyBwgBEgNHUlVAAUABQAJIAXABmAEB&amp;hl=pt-BR&amp;gl=BR&amp;curr=BRL" rel="noopener noreferrer">Google Voos, busca GRU–LIS<span aria-hidden="true"> →</span></a>
+<span class="meta"> · Visto em 3 de dez. de 2026, 17:32 BRT · Lista de resultados aberta</span></li><li><a class="source" href="https://www.skyscanner.com.br/transporte/passagens-aereas/gru/lis/270310/270320/?adultsv2=2&amp;childrenv2=7&amp;cabinclass=economy&amp;rtn=1" rel="noopener noreferrer">Skyscanner, busca GRU–LIS<span aria-hidden="true"> →</span></a>
+<span class="meta"> · Visto em 3 de dez. de 2026, 17:32 BRT</span></li><li><a class="source" href="https://www.booking.com/searchresults.pt-br.html?ss=Lisboa&amp;checkin=2027-03-10&amp;checkout=2027-03-20&amp;group_adults=2&amp;group_children=1&amp;no_rooms=1&amp;selected_currency=BRL&amp;age=7" rel="noopener noreferrer">Booking.com, busca Lisboa<span aria-hidden="true"> →</span></a>
+<span class="meta"> · Visto em 3 de dez. de 2026, 17:32 BRT</span></li><li><a class="source" href="https://www.hoteis.com/Hotel-Search?destination=Lisboa&amp;startDate=2027-03-10&amp;endDate=2027-03-20&amp;rooms=1&amp;adults=2&amp;children=1_7" rel="noopener noreferrer">Hoteis.com, busca Lisboa<span aria-hidden="true"> →</span></a>
+<span class="meta"> · Visto em 3 de dez. de 2026, 17:32 BRT</span></li><li><a class="source" href="https://www.decolar.com/pacotes/" rel="noopener noreferrer">Decolar, pacotes<span aria-hidden="true"> →</span></a>
+<span class="meta"> · Visto em 3 de dez. de 2026, 17:32 BRT</span></li></ol></section>
+<footer class="foot"><p>Este relatório é um retrato do momento indicado acima. Preços e disponibilidade mudam a qualquer instante e só valem na página do fornecedor. Nada foi reservado ou comprado. Confira regras de bagagem, cancelamento e documentos antes de pagar.</p><p class="by">Gerado com trip-scout</p></footer>
+</main>
+</body>
+</html>
